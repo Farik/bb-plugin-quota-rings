@@ -1,0 +1,13 @@
+Third-party code bundled in the build output
+=============================================
+
+The built bundle (dist/server.js, produced by `bb plugin build`) includes code
+from the following third-party package:
+
+  zod 4.6.7 — MIT License
+  Copyright (c) 2025 Colin McDonnell
+  License text: node_modules/zod/LICENSE
+  Upstream: https://github.com/colinhacks/zod
+
+React and the BB plugin SDK are not bundled: they are provided at runtime by
+the host application (dist/app.js loads them from the shared plugin runtime).
