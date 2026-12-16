@@ -4,6 +4,8 @@ Keep subscription quotas in view at the bottom of the BB sidebar: each provider'
 two rings around it — the 5-hour window, the week, the month — coloured by how fast you are
 spending.
 
+![The same indicator row in the light and the dark theme, split diagonally](docs/screenshots/themes-split.png)
+
 **Privacy:** the plugin reads only what BB and your usage plugins already know. It polls no
 provider itself and sends nothing anywhere. The only outgoing request is the provider-icon
 download, and only if you set an icon source.

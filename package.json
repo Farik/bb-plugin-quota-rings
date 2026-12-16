@@ -1,10 +1,17 @@
 {
   "name": "bb-plugin-quota-rings",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "license": "MIT",
   "keywords": [
-    "bb-plugin"
+    "bb-plugin",
+    "quota",
+    "usage-limits",
+    "rate-limits",
+    "subscription",
+    "claude-code",
+    "codex",
+    "sidebar"
   ],
   "engines": {
     "bb": ">=0.51",
@@ -12,7 +19,7 @@
   },
   "bb": {
     "name": "Quota Rings",
-    "description": "Compact subscription-quota rings above the BB sidebar footer.",
+    "description": "See how much of every AI subscription's 5-hour, weekly and monthly quota is left, as rings in the BB sidebar.",
     "branding": {
       "icon": "Gauge"
     },
