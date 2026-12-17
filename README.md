@@ -10,7 +10,7 @@ spending.
 provider itself and sends nothing anywhere. The only outgoing request is the provider-icon
 download, and only if you set an icon source.
 
-![The BB sidebar with the quota rings above its footer, light and dark theme](docs/screenshots/sidebar.png)
+<img src="docs/screenshots/sidebar.png" width="320" alt="The BB sidebar with the quota rings above its footer, half light and half dark theme; the thread list in the middle is cut out">
 
 *The rings sit right above the sidebar footer (here at 1×; the default 2× fits fewer per row in a
 narrow sidebar). Below — the same row in each icon style.*

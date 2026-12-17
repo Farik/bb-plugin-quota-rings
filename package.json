@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-quota-rings",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "license": "MIT",
   "keywords": [
@@ -29,11 +29,10 @@
   "bbMarketplace": {
     "category": "token-usage-and-limits",
     "screenshots": [
-      "./docs/screenshots/sidebar.png",
-      "./docs/screenshots/rings-light.png",
-      "./docs/screenshots/settings.png",
-      "./docs/screenshots/rings-dark.png",
-      "./docs/screenshots/hover-banner.png"
+      "./docs/marketplace/1-cover.png",
+      "./docs/marketplace/2-sidebar.png",
+      "./docs/marketplace/3-windows.png",
+      "./docs/marketplace/4-pace.png"
     ]
   },
   "scripts": {
